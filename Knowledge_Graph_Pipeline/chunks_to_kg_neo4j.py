@@ -10,14 +10,14 @@ def process_text_to_graph(
     from dotenv import load_dotenv
     import os
 
-    from neo4j_functions.execute_cypher_code import execute_cypher
-    from neo4j_functions.get_neo_schema import get_neo4j_schema
-    from chunker import split_into_sentence_chunks
+    from Knowledge_Graph_Pipeline.execute_cypher_code import execute_cypher
+    from Knowledge_Graph_Pipeline.get_neo_schema import get_neo4j_schema
+    from Knowledge_Graph_Pipeline.chunker import split_into_sentence_chunks
 
     # -----------------------------
     # Load environment variables
     # -----------------------------
-    load_dotenv(".env")
+    load_dotenv("../.env")
 
     groq_api_key = os.getenv("GROQ_API_KEY")
 
